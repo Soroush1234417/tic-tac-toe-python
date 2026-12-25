@@ -6,7 +6,7 @@ A modular, object-oriented terminal-based **Tic-Tac-Toe** game written in Python
 
 - **Dynamic Board Size:** Play on the classic `3x3` grid or any custom `N × N` board (`N >= 3`).
 - **Win Condition:** Fill an entire row, column, or main diagonal (N in a row).
-- **Multiple Game Modes:**
+- **Game Modes:** Three AI difficulty levels and local 1 vs 1:
   - **Easy AI:** Makes random valid moves.
   - **Medium AI:** Detects and blocks the player's immediate winning moves.
   - **Hard AI:** Prioritizes winning moves first, then blocks the player's winning threats.
@@ -14,6 +14,7 @@ A modular, object-oriented terminal-based **Tic-Tac-Toe** game written in Python
 - **Save & Resume:** Press `0` on any turn to save the current match state to a local JSON file (`tic_tac_toe_save.json`) and continue later from the main menu.
 - **Clean OOP Design:** Built using Python's `abc` (Abstract Base Classes) and `@property` setters for input validation.
 - **Zero External Dependencies:** Uses only the Python Standard Library (`os`, `sys`, `json`, `random`, `time`, `abc`).
+
 ## Project Structure
 
 ```text
