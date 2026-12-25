@@ -1,0 +1,12 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local game save file
+tic_tac_toe_save.json
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
