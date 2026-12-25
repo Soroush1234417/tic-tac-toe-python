@@ -5,15 +5,15 @@ A modular, object-oriented terminal-based **Tic-Tac-Toe** game written in Python
 ## Features
 
 - **Dynamic Board Size:** Play on the classic `3x3` grid or any custom `N × N` board (`N >= 3`).
+- **Win Condition:** Fill an entire row, column, or main diagonal (N in a row).
 - **Multiple Game Modes:**
   - **Easy AI:** Makes random valid moves.
   - **Medium AI:** Detects and blocks the player's immediate winning moves.
   - **Hard AI:** Prioritizes winning moves first, then blocks the player's winning threats.
   - **1 vs 1 (Local Multiplayer):** Play against another player on the same machine.
 - **Save & Resume:** Press `0` on any turn to save the current match state to a local JSON file (`tic_tac_toe_save.json`) and continue later from the main menu.
-- **Clean OOP Design:** Built using Python's `abc` (Abstract Base Classes), `__slots__` for memory efficiency, and `@property` setters for input validation.
-- **Zero External Dependencies:** Uses only the Python Standard Library (`os`, `json`, `random`, `time`, `abc`).
-
+- **Clean OOP Design:** Built using Python's `abc` (Abstract Base Classes) and `@property` setters for input validation.
+- **Zero External Dependencies:** Uses only the Python Standard Library (`os`, `sys`, `json`, `random`, `time`, `abc`).
 ## Project Structure
 
 ```text
@@ -21,6 +21,7 @@ A modular, object-oriented terminal-based **Tic-Tac-Toe** game written in Python
 ├── main.py                # Application entry point
 ├── secondary_source.py    # Core game engine, AI, board rendering, and save/load logic
 ├── .gitignore             # Excludes cache files and local save data
+├── LICENSE                # MIT License
 └── README.md              # Project documentation
 ```
 
@@ -48,4 +49,4 @@ A modular, object-oriented terminal-based **Tic-Tac-Toe** game written in Python
 
 ## License
 
-This project is open-source and available under the [MIT License](https://opensource.org/licenses/MIT).
+This project is open-source and available under the [MIT License](LICENSE).
